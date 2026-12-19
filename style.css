@@ -43,9 +43,6 @@ aside a:hover {
 a {
     display: block;
 }
-.drawer {
-    display: none;
-}
 footer p {
     margin: 4px 0;
 }
@@ -79,10 +76,11 @@ section {
 .notebook h3 {
     margin: 0 0 12px;
     font-size: 1.3rem;
-    font-family: "Oswald", cursive, sans-serif;
+    font-family: 'Goudy Bookletter 1911', serif;
 }
 .notebook p {
     margin: 0;
     font-size: 0.95rem;
     line-height: 24px;
+    font-family: 'Goudy Bookletter 1911', serif;
 }
